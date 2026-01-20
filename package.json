@@ -1,0 +1,16 @@
+{
+  "name": "managed-html5-runtime-fiori-launchpad-mta",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node create.js",
+    "build": "mbt build --mtar managed-html5-runtime-fiori-launchpad-mta",
+    "deploy": "cf deploy mta_archives/managed-html5-runtime-fiori-launchpad-mta.mtar"
+  },
+  "devDependencies": {
+    "mbt": "latest"
+  },
+  "dependencies": {
+    "@sap-cloud-sdk/core": "^1.54.2",
+    "axios": "^0.21.1"
+  }
+}

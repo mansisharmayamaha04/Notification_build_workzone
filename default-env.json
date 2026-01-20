@@ -1,0 +1,77 @@
+{
+    "VCAP_SERVICES": {
+        "destination": [
+            {
+                "label": "destination",
+                "provider": null,
+                "plan": "lite",
+                "name": "notification-test-content-destination-service",
+                "tags": [
+                    "destination",
+                    "conn",
+                    "connsvc"
+                ],
+                "instance_guid": "00849954-cdd4-4da2-9c94-a77f1eb7e779",
+                "instance_name": "notification-test-content-destination-service",
+                "binding_guid": "ae9d65c6-e542-4abd-95c7-94d70c0f52d9",
+                "binding_name": null,
+                "credentials": {
+                    "apiurl": "https://api.authentication.us10.hana.ondemand.com",
+                    "clientid": "sb-sample-manage-products-8e4ae866trial-dev!t579582",
+                    "clientsecret": "275c5b1f-6e20-4dbf-a32f-c47dfe2ac762$POErO_cuOnt8noARZ1YLF-L_RisyAGz2G7IONy0d6vs=",
+                    "credential-type": "binding-secret",
+                    "identityzone": "8e4ae866trial",
+                    "identityzoneid": "68869b23-1e0d-4e2e-9580-e2d16942af3b",
+                    "sburl": "https://internal-xsuaa.authentication.us10.hana.ondemand.com",
+                    "serviceInstanceId": "e4b8b50c-52f4-4099-8226-aea7dfb0bc65",
+                    "subaccountid": "68869b23-1e0d-4e2e-9580-e2d16942af3b",
+                    "tenantid": "68869b23-1e0d-4e2e-9580-e2d16942af3b",
+                    "tenantmode": "dedicated",
+                    "uaadomain": "authentication.us10.hana.ondemand.com",
+                    "url": "https://8e4ae866trial.authentication.us10.hana.ondemand.com",
+                    "uri": "https://destination-configuration.cfapps.us10.hana.ondemand.com",
+                    "verificationkey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvVQR01OGJ8Be9A73DS1N\nQ+ZLdhu7HaHepGptISh77AMHkhG30hTP02tPunhxLI7brRQrPuf6OFhzy5YyZlKZ\n4mdCOcmdazHBbT/2n7HdNH3szv3VxKyDY8HkiNVY6U+1P+p+w0JwsF5gyvximG8j\nLzlyEWcoJCOaGzuGuvNMC1at3WI46D5ZkkaycIPayree1YE0gKlLJwhI2shBNhZu\nE88cNm7Kv1SOddH6OK03Cc/CzA7+GyzDIGNx7b4pgbrRGicl9iLAJLdEWguPCtU5\nyrmy9lTVD96pGcUm72vyea8vmCVEFQelqDMZTCc3nMqXleFhBEJrYaQYeL+Pb6WF\njwIDAQAB\n-----END PUBLIC KEY-----",
+                    "xsappname": "sample-manage-products-8e4ae866trial-dev!t579582",
+                    "zoneid": "68869b23-1e0d-4e2e-9580-e2d16942af3b"
+                },
+                "syslog_drain_url": null,
+                "volume_mounts": []
+            }
+        ],
+        "xsuaa": [
+            {
+                "label": "xsuaa",
+                "provider": null,
+                "plan": "application",
+                "name": "notification-test-content-xsuaa-service",
+                "tags": [
+                    "xsuaa"
+                ],
+                "instance_guid": "abc0c759-4eee-4767-a09f-226e0d20df59",
+                "instance_name": "notification-test-content-xsuaa-service",
+                "binding_guid": "5d93c1b7-9940-4676-aeb0-6f055dc94b5a",
+                "binding_name": null,
+                "credentials": {
+                    "clientid": "sb-clone8d6630fa8dd4420a8b4681ac40009cf7!b579582|destination-xsappname!b62",
+                    "clientsecret": "6a19cc2c-4fd4-4563-b0c4-dfc47eed9d67$M4mIYd5zPhcKgWzNHWH7_ZD96aPGRlZ4rUXFCBg16pA=",
+                    "credential-type": "binding-secret",
+                    "identityzone": "8e4ae866trial",
+                    "instanceid": "8d6630fa-8dd4-420a-8b46-81ac40009cf7",
+                    "tenantid": "68869b23-1e0d-4e2e-9580-e2d16942af3b",
+                    "tenantmode": "dedicated",
+                    "token-type": [
+                        "xsuaa",
+                        "ias"
+                    ],
+                    "uaadomain": "authentication.us10.hana.ondemand.com",
+                    "uri": "https://destination-configuration.cfapps.us10.hana.ondemand.com",
+                    "url": "https://8e4ae866trial.authentication.us10.hana.ondemand.com",
+                    "verificationkey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvVQR01OGJ8Be9A73DS1N\nQ+ZLdhu7HaHepGptISh77AMHkhG30hTP02tPunhxLI7brRQrPuf6OFhzy5YyZlKZ\n4mdCOcmdazHBbT/2n7HdNH3szv3VxKyDY8HkiNVY6U+1P+p+w0JwsF5gyvximG8j\nLzlyEWcoJCOaGzuGuvNMC1at3WI46D5ZkkaycIPayree1YE0gKlLJwhI2shBNhZu\nE88cNm7Kv1SOddH6OK03Cc/CzA7+GyzDIGNx7b4pgbrRGicl9iLAJLdEWguPCtU5\nyrmy9lTVD96pGcUm72vyea8vmCVEFQelqDMZTCc3nMqXleFhBEJrYaQYeL+Pb6WF\njwIDAQAB\n-----END PUBLIC KEY-----",
+                    "xsappname": "clone8d6630fa8dd4420a8b4681ac40009cf7!b579582|destination-xsappname!b62"
+                },
+                "syslog_drain_url": null,
+                "volume_mounts": []
+            }
+        ]
+    }
+}
